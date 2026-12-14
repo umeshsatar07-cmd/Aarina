@@ -1,1 +1,1 @@
-# Aarina A1
+# Aarinax
